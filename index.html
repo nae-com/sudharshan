@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080b18">
-<title>Sudharan Sir | Official Community</title>
+<title>I Bulls Sir | Official Community</title>
 
-  <!-- Meta Pixel Code -->
+<!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -24,7 +24,6 @@ src="https://www.facebook.com/tr?id=3079609232432676&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
 
-</script>
 <noscript>
 <img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1444974521132055&ev=PageView&noscript=1"/>
@@ -245,6 +244,14 @@ margin-top:15px;
 
 .note span{color:#65e6a2}
 
+.redirect-info{
+font-size:10px;
+color:#aebdff;
+margin-top:10px;
+}
+
+.redirect-info strong{color:#65e6a2}
+
 /* NETAD EXPERT BUTTON */
 .ad-section{
 display:flex;
@@ -330,7 +337,7 @@ h1{font-size:32px}
 <div class="container">
 
 <header class="header">
-<div class="brand">SUDHARAN <span>SIR.</span></div>
+<div class="brand">I BULLS <span>SIR.</span></div>
 <div class="status">
 <span class="dot"></span>
 OFFICIAL COMMUNITY
@@ -341,12 +348,12 @@ OFFICIAL COMMUNITY
 
 <section class="hero">
 
-<div class="symbol">S</div>
+<div class="symbol">I</div>
 
 <div class="tag">✦ WELCOME TO OUR COMMUNITY</div>
 
 <h1>
-SUDHARAN
+I BULLS
 <span>SIR</span>
 </h1>
 
@@ -371,6 +378,10 @@ JOIN TELEGRAM COMMUNITY →
 <span>●</span> Connect with our official community
 </div>
 
+<div class="redirect-info">
+Redirecting to Telegram in <strong id="countdown">5</strong>s...
+</div>
+
 </section>
 
 <!-- NETAD EXPERT CTA -->
@@ -392,21 +403,38 @@ Educational and informational content only. No specific results or outcomes are 
 </div>
 
 <footer>
-© 2026 <strong>SUDHARAN SIR</strong> · All Rights Reserved.
+© 2026 <strong>I BULLS SIR</strong> · All Rights Reserved.
 </footer>
 
 </main>
 </div>
 
 <script>
+const TELEGRAM_URL = "https://t.me/+34h2xjIDHH83YjFl";
+
 function trackJoinClick(placement){
 if(typeof fbq === 'function'){
 fbq('track','Lead',{
-content_name:'Sudharan Sir Telegram',
+content_name:'I Bulls Sir Telegram',
 placement:placement
 });
 }
 }
+
+let secondsLeft = 5;
+const countdownEl = document.getElementById("countdown");
+
+const timer = setInterval(() => {
+secondsLeft -= 1;
+if (countdownEl) {
+countdownEl.textContent = Math.max(secondsLeft, 0);
+}
+if (secondsLeft <= 0) {
+clearInterval(timer);
+trackJoinClick("auto_redirect");
+window.location.replace(TELEGRAM_URL);
+}
+}, 1000);
 </script>
 
 </body>
