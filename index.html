@@ -2,31 +2,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
-  <!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '3066988650323276');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=3066988650323276&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
-  
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080b18">
+<meta name="theme-color" content="#090d1c">
 
-<title>I Bulls Sir | Shudh arshan Education</title>
-<meta name="description" content="Explore educational resources, learning discussions and useful updates from I Bulls Sir and Shudharshan Education.">
+<title>Shudharshan Education</title>
+<meta name="description" content="Explore educational content and learning resources with Shudharshan Education.">
 
 <!-- META PIXEL -->
 <script>
@@ -49,7 +30,6 @@ src="https://www.facebook.com/tr?id=3079609232432676&ev=PageView&noscript=1">
 </noscript>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
@@ -59,21 +39,9 @@ padding:0;
 box-sizing:border-box;
 }
 
-:root{
---bg:#080b18;
---blue:#668aff;
---purple:#995fff;
---muted:#9ca8c3;
---green:#5ce5a2;
-}
-
-html{
-scroll-behavior:smooth;
-}
-
 body{
 font-family:'Plus Jakarta Sans',sans-serif;
-background:var(--bg);
+background:#090d1c;
 color:#fff;
 min-height:100vh;
 overflow-x:hidden;
@@ -82,26 +50,26 @@ overflow-x:hidden;
 body:before{
 content:"";
 position:fixed;
-width:320px;
-height:320px;
+width:300px;
+height:300px;
 top:-150px;
-left:-130px;
-background:#3e5cff;
+left:-120px;
+background:#4965ff;
 filter:blur(140px);
-opacity:.25;
+opacity:.22;
 pointer-events:none;
 }
 
 body:after{
 content:"";
 position:fixed;
-width:300px;
-height:300px;
+width:280px;
+height:280px;
 right:-140px;
 bottom:-120px;
-background:#963fff;
-filter:blur(145px);
-opacity:.20;
+background:#9148ff;
+filter:blur(140px);
+opacity:.18;
 pointer-events:none;
 }
 
@@ -109,57 +77,68 @@ pointer-events:none;
 position:relative;
 z-index:1;
 width:100%;
-max-width:440px;
+max-width:410px;
 margin:auto;
-padding:15px 15px 24px;
+padding:18px 15px 22px;
 }
 
-/* HEADER */
+/* MAIN CARD */
 
-.header{
-display:flex;
-justify-content:space-between;
-align-items:center;
-gap:8px;
-margin-bottom:15px;
+.card{
+text-align:center;
+padding:24px 17px 20px;
+border-radius:23px;
+border:1px solid #34416b;
+background:linear-gradient(145deg,#1b274b,#101629 75%);
+box-shadow:0 18px 50px #0007;
+animation:show .7s ease both;
 }
+
+/* LOGO */
+
+.logo-wrap{
+width:94px;
+height:94px;
+padding:4px;
+margin:0 auto 15px;
+border-radius:50%;
+background:linear-gradient(135deg,#8baaff,#a06aff,#5979ff);
+box-shadow:0 8px 28px #617aff55;
+animation:float 4s ease-in-out infinite;
+}
+
+.logo{
+width:100%;
+height:100%;
+display:block;
+object-fit:cover;
+border-radius:50%;
+border:3px solid #17203b;
+}
+
+/* BRAND */
 
 .brand{
-font-size:14px;
+font-size:23px;
 font-weight:800;
-letter-spacing:.6px;
+letter-spacing:-.7px;
+background:linear-gradient(90deg,#9bb5ff,#c19bff);
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
 }
 
-.brand span{
-color:#91a9ff;
-}
-
-.official{
-display:flex;
-align-items:center;
-gap:6px;
-font-size:8px;
-font-weight:800;
-letter-spacing:.6px;
-color:#c3d0ff;
-padding:8px 10px;
-background:#192342;
-border:1px solid #354875;
-border-radius:30px;
-white-space:nowrap;
-}
-
-.dot{
-width:6px;
-height:6px;
-background:#58e6a0;
-border-radius:50%;
-box-shadow:0 0 9px #58e6a0;
+.subtitle{
+font-size:11px;
+line-height:1.8;
+color:#a2aec8;
+max-width:290px;
+margin:10px auto 18px;
 }
 
 /* TOP CTA */
 
-.top-cta{
+.join-btn{
 position:relative;
 display:flex;
 align-items:center;
@@ -167,264 +146,87 @@ justify-content:center;
 gap:9px;
 width:100%;
 min-height:53px;
-padding:13px 12px;
-margin-bottom:17px;
-border-radius:14px;
-background:linear-gradient(105deg,#527eff,#7956f1,#985fe9);
-box-shadow:0 9px 27px #675cff48;
+padding:13px;
+border-radius:13px;
+background:linear-gradient(105deg,#527dff,#7955f1,#965fea);
 color:#fff;
 text-decoration:none;
 font-size:11px;
 font-weight:800;
-letter-spacing:.35px;
-overflow:hidden;
+letter-spacing:.3px;
+box-shadow:0 9px 26px #665bff50;
 transition:.3s;
+overflow:hidden;
 }
 
-.top-cta:before{
-content:"";
-position:absolute;
-top:0;
-left:-110%;
-height:100%;
-width:60%;
-background:linear-gradient(100deg,transparent,#ffffff50,transparent);
-transform:skewX(-20deg);
-animation:shine 4s infinite;
-}
-
-.top-cta:hover{
+.join-btn:hover{
 transform:translateY(-2px);
-box-shadow:0 13px 32px #675cff70;
+box-shadow:0 12px 30px #665bff75;
 }
 
-.top-cta svg{
+.telegram{
 width:20px;
 height:20px;
 flex-shrink:0;
 }
 
-/* MAIN CARD */
+/* CONTENT */
 
-.hero{
-position:relative;
-overflow:hidden;
-text-align:center;
-padding:25px 17px 22px;
-border:1px solid #303e68;
-border-radius:24px;
-background:linear-gradient(145deg,rgba(38,53,99,.75),rgba(13,18,37,.97) 70%);
-box-shadow:0 20px 55px #0008;
-animation:appear .8s ease both;
-}
-
-.hero:before{
-content:"";
-position:absolute;
-width:210px;
-height:210px;
-top:-140px;
-left:50%;
-transform:translateX(-50%);
-background:#6983ff;
-filter:blur(90px);
-opacity:.24;
-pointer-events:none;
-}
-
-.hero>*{
-position:relative;
-z-index:1;
-}
-
-/* LOGO */
-
-.logo-wrap{
-width:105px;
-height:105px;
-padding:4px;
-margin:0 auto 15px;
-border-radius:50%;
-background:linear-gradient(140deg,#8caaff,#a26aff,#527cff);
-box-shadow:0 0 0 6px #819aff15,0 10px 30px #617bff50;
-animation:float 4s ease-in-out infinite;
-}
-
-.logo{
-width:100%;
-height:100%;
-object-fit:cover;
-border-radius:50%;
-border:3px solid #151d35;
-display:block;
-}
-
-.tag{
-display:inline-block;
-padding:7px 12px;
-margin-bottom:13px;
-border:1px solid #405389;
-border-radius:30px;
-background:#202d50;
-color:#b9c8ff;
-font-size:8px;
-font-weight:800;
-letter-spacing:1px;
-}
-
-h1{
-font-size:37px;
-line-height:1.08;
-letter-spacing:-1.5px;
-font-weight:800;
-}
-
-h1 span{
-display:block;
-background:linear-gradient(90deg,#91acff,#c09aff,#7f9bff);
--webkit-background-clip:text;
-background-clip:text;
-color:transparent;
-}
-
-.education{
-font-size:11px;
-font-weight:800;
-letter-spacing:2px;
-margin-top:10px;
-color:#d0d9ff;
-}
-
-.education span{
-color:#9c80ff;
-}
-
-.subtitle{
-max-width:310px;
-margin:13px auto 18px;
-font-size:11px;
-line-height:1.85;
-color:var(--muted);
-}
-
-/* INFO */
-
-.info-list{
+.features{
 display:grid;
 gap:9px;
+margin-top:17px;
 text-align:left;
-margin:0 auto 17px;
-max-width:320px;
 }
 
-.info-item{
+.feature{
 display:flex;
 align-items:center;
-gap:10px;
-padding:10px 11px;
-background:#ffffff07;
+gap:11px;
+padding:10px 12px;
 border:1px solid #ffffff12;
-border-radius:12px;
+border-radius:11px;
+background:#ffffff07;
 }
 
-.info-icon{
-width:31px;
-height:31px;
+.feature-icon{
+width:30px;
+height:30px;
 display:flex;
 align-items:center;
 justify-content:center;
-flex-shrink:0;
-border-radius:9px;
 background:#718cff20;
+border-radius:9px;
 font-size:15px;
+flex-shrink:0;
 }
 
-.info-text strong{
+.feature strong{
 display:block;
 font-size:10px;
+font-weight:700;
 margin-bottom:3px;
 }
 
-.info-text small{
+.feature small{
 font-size:9px;
+color:#9ca8c1;
 line-height:1.5;
-color:#9ca8c3;
 }
 
-/* SECOND CTA */
+/* NOTE */
 
-.bottom-cta{
-display:flex;
-align-items:center;
-justify-content:center;
-gap:9px;
-min-height:49px;
-padding:12px;
-border:1px solid #758aff80;
-border-radius:12px;
-background:#202e52;
-color:#fff;
-text-decoration:none;
-font-size:10px;
-font-weight:800;
-transition:.3s;
-}
-
-.bottom-cta:hover{
-background:#2d3e70;
-}
-
-.join-note{
+.note{
 font-size:9px;
 line-height:1.7;
-color:#a3afc8;
-margin-top:12px;
-}
-
-.join-note span{
-color:var(--green);
-}
-
-/* EDUCATION BRAND */
-
-.edu-card{
-margin-top:15px;
-padding:14px 12px;
-border:1px solid #303b60;
-border-radius:15px;
-background:linear-gradient(110deg,#171f3c,#17142f);
-text-align:center;
-}
-
-.edu-label{
-font-size:8px;
-font-weight:700;
-letter-spacing:1.5px;
-color:#8d9dc5;
-margin-bottom:5px;
-}
-
-.edu-name{
-font-size:15px;
-font-weight:800;
-letter-spacing:1px;
-background:linear-gradient(90deg,#9bb4ff,#c29bff);
--webkit-background-clip:text;
-background-clip:text;
-color:transparent;
-}
-
-.edu-caption{
-font-size:9px;
-color:#929cb5;
-margin-top:5px;
+color:#98a5bf;
+margin-top:14px;
 }
 
 /* NETAD */
 
 .ad-section{
-display:flex;
-justify-content:center;
+text-align:center;
 margin-top:17px;
 }
 
@@ -434,15 +236,15 @@ align-items:center;
 justify-content:center;
 gap:8px;
 padding:10px 15px;
-border:1px solid #ff566d75;
+border:1px solid #ff526b70;
 border-radius:50px;
 background:linear-gradient(110deg,#e32942,#a91638);
-color:white;
+color:#fff;
 text-decoration:none;
 font-size:9px;
 font-weight:800;
 letter-spacing:.5px;
-box-shadow:0 5px 17px #e3294230;
+box-shadow:0 5px 18px #e3294230;
 transition:.3s;
 }
 
@@ -453,63 +255,47 @@ transform:translateY(-2px);
 /* FOOTER */
 
 .disclaimer{
-max-width:360px;
-margin:15px auto 0;
-text-align:center;
 font-size:8px;
 line-height:1.8;
-color:#75819b;
+text-align:center;
+color:#77829b;
+margin:15px auto 0;
+max-width:350px;
 }
 
 footer{
-text-align:center;
 font-size:9px;
-color:#77819b;
+color:#77829b;
+text-align:center;
 margin-top:12px;
 }
-
-footer strong{
-color:#a9baff;
-}
-
-/* ANIMATION */
 
 @keyframes float{
 0%,100%{transform:translateY(0)}
 50%{transform:translateY(-5px)}
 }
 
-@keyframes appear{
+@keyframes show{
 from{opacity:0;transform:translateY(15px)}
 to{opacity:1;transform:translateY(0)}
 }
 
-@keyframes shine{
-0%,60%{left:-110%}
-100%{left:150%}
-}
-
 @media(max-width:360px){
 .container{
-padding:12px 11px 20px;
+padding:13px 11px 18px;
 }
 
-.hero{
-padding:22px 13px 18px;
-}
-
-h1{
-font-size:33px;
+.card{
+padding:21px 13px 17px;
 }
 
 .logo-wrap{
-width:90px;
-height:90px;
+width:82px;
+height:82px;
 }
 
-.top-cta{
-font-size:10px;
-min-height:50px;
+.brand{
+font-size:21px;
 }
 }
 
@@ -526,107 +312,71 @@ transition:none!important;
 
 <div class="container">
 
-<header class="header">
-<div class="brand">I BULLS <span>SIR.</span></div>
-
-<div class="official">
-<span class="dot"></span>
-OFFICIAL COMMUNITY
-</div>
-</header>
-
-<!-- CTA AT TOP -->
-<a
-href="https://t.me/+34h2xjIDHH83YjFl"
-target="_blank"
-rel="noopener noreferrer"
-class="top-cta"
-onclick="trackJoinClick('top_cta')">
-
-<svg viewBox="0 0 24 24" fill="currentColor">
-<path d="M21.8 3.2 18.7 20c-.2 1.2-.9 1.5-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6.1 13.6l-4.9-1.5c-1.1-.4-1.1-1.1.2-1.6L20.5 2.7c.9-.3 1.6.2 1.3.5z"/>
-</svg>
-
-JOIN OUR TELEGRAM COMMUNITY
-<span>→</span>
-</a>
-
-<main>
-
-<section class="hero">
+<main class="card">
 
 <div class="logo-wrap">
 <img
 src="PHOTO-2026-12-24-11-25-04.jpg"
-alt="I Bulls Sir Logo"
+alt="Shudharshan Education"
 class="logo">
 </div>
 
-<div class="tag">✦ WELCOME TO OUR COMMUNITY</div>
-
-<h1>
-I BULLS
-<span>SIR</span>
-</h1>
-
-<div class="education">
-SHUDHARSHAN <span>EDUCATION</span>
-</div>
+<h1 class="brand">SHUDHARSHAN EDUCATION</h1>
 
 <p class="subtitle">
-Explore educational resources, learning discussions and useful market-related updates. Connect with a community of people who share an interest in learning.
+Explore educational resources, learning material and informative discussions.
 </p>
 
-<div class="info-list">
-
-<div class="info-item">
-<div class="info-icon">📚</div>
-<div class="info-text">
-<strong>Educational Resources</strong>
-<small>Explore useful learning material and information.</small>
-</div>
-</div>
-
-<div class="info-item">
-<div class="info-icon">💬</div>
-<div class="info-text">
-<strong>Learning Discussions</strong>
-<small>Connect and participate in relevant discussions.</small>
-</div>
-</div>
-
-<div class="info-item">
-<div class="info-icon">🔔</div>
-<div class="info-text">
-<strong>Community Updates</strong>
-<small>Stay informed about announcements and updates.</small>
-</div>
-</div>
-
-</div>
-
+<!-- TELEGRAM CTA AT TOP -->
 <a
 href="https://t.me/+34h2xjIDHH83YjFl"
 target="_blank"
 rel="noopener noreferrer"
-class="bottom-cta"
-onclick="trackJoinClick('bottom_cta')">
+class="join-btn"
+onclick="trackJoin()">
 
-✈ EXPLORE TELEGRAM COMMUNITY →
+<svg class="telegram" viewBox="0 0 24 24" fill="currentColor">
+<path d="M21.8 3.2 18.7 20c-.2 1.2-.9 1.5-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6.1 13.6l-4.9-1.5c-1.1-.4-1.1-1.1.2-1.6L20.5 2.7c.9-.3 1.6.2 1.3.5z"/>
+</svg>
 
+JOIN TELEGRAM
+
+<span>→</span>
 </a>
 
-<p class="join-note">
-<span>✓</span> Interested in the community? Visit and explore it at your own pace.
+<div class="features">
+
+<div class="feature">
+<div class="feature-icon">📚</div>
+<div>
+<strong>Learning Resources</strong>
+<small>Educational information and useful material.</small>
+</div>
+</div>
+
+<div class="feature">
+<div class="feature-icon">💬</div>
+<div>
+<strong>Informative Discussions</strong>
+<small>Explore topics and share learning interests.</small>
+</div>
+</div>
+
+<div class="feature">
+<div class="feature-icon">🔔</div>
+<div>
+<strong>Latest Updates</strong>
+<small>Read community announcements and updates.</small>
+</div>
+</div>
+
+</div>
+
+<p class="note">
+Visit the Telegram page to explore the available content.
 </p>
 
-</section>
-
-<div class="edu-card">
-<div class="edu-label">PRESENTED BY</div>
-<div class="edu-name">SHUDHARSHAN EDUCATION</div>
-<div class="edu-caption">Learning • Knowledge • Community</div>
-</div>
+</main>
 
 <div class="ad-section">
 <a
@@ -634,30 +384,26 @@ href="https://t.me/+SX3wdjpXjbwwNzg1"
 target="_blank"
 rel="noopener noreferrer"
 class="ad-btn">
-
 ✦ AD MANAGED BY NETAD EXPERT ↗
-
 </a>
 </div>
 
 <p class="disclaimer">
-Educational and informational content only. Market-related discussions are not financial advice. No profits or specific outcomes are guaranteed. Trading and investing involve financial risk.
+Educational content only. No financial results or outcomes are promised. Trading and investing involve risk.
 </p>
 
 <footer>
-© 2026 <strong>I BULLS SIR</strong> · All Rights Reserved.
+© 2026 Shudharshan Education
 </footer>
 
-</main>
 </div>
 
 <script>
-function trackJoinClick(placement){
+function trackJoin(){
 if(typeof fbq === 'function'){
 fbq('track','Lead',{
-content_name:'I Bulls Sir Telegram Community',
-content_category:'Educational Community',
-placement:placement
+content_name:'Shudharshan Education',
+content_category:'Education'
 });
 }
 }
