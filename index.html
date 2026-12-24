@@ -1,12 +1,15 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080b18">
-<title>I Bulls Sir | Official Community</title>
 
-<!-- Meta Pixel Code -->
+<title>I Bulls Sir | Shudh arshan Education</title>
+<meta name="description" content="Explore educational resources, learning discussions and useful updates from I Bulls Sir and Shudharshan Education.">
+
+<!-- META PIXEL -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -14,31 +17,45 @@ n.callMethod.apply(n,arguments):n.queue.push(arguments)};
 if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
 n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
+s.parentNode.insertBefore(t,s)}(window,document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '3079609232432676');
-fbq('track', 'PageView');
+
+fbq('init','3079609232432676');
+fbq('track','PageView');
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=3079609232432676&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
 
 <noscript>
 <img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1444974521132055&ev=PageView&noscript=1"/>
+src="https://www.facebook.com/tr?id=3079609232432676&ev=PageView&noscript=1">
 </noscript>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+:root{
+--bg:#080b18;
+--blue:#668aff;
+--purple:#995fff;
+--muted:#9ca8c3;
+--green:#5ce5a2;
+}
+
+html{
+scroll-behavior:smooth;
+}
 
 body{
 font-family:'Plus Jakarta Sans',sans-serif;
-background:#080b18;
-color:#f7f8ff;
+background:var(--bg);
+color:#fff;
 min-height:100vh;
 overflow-x:hidden;
 }
@@ -46,24 +63,26 @@ overflow-x:hidden;
 body:before{
 content:"";
 position:fixed;
-width:350px;height:350px;
-border-radius:50%;
-background:#354fff;
-filter:blur(150px);
-opacity:.23;
-top:-160px;left:-120px;
+width:320px;
+height:320px;
+top:-150px;
+left:-130px;
+background:#3e5cff;
+filter:blur(140px);
+opacity:.25;
 pointer-events:none;
 }
 
 body:after{
 content:"";
 position:fixed;
-width:300px;height:300px;
-border-radius:50%;
-background:#8c3cff;
-filter:blur(150px);
-opacity:.18;
-right:-130px;bottom:-100px;
+width:300px;
+height:300px;
+right:-140px;
+bottom:-120px;
+background:#963fff;
+filter:blur(145px);
+opacity:.20;
 pointer-events:none;
 }
 
@@ -71,193 +90,323 @@ pointer-events:none;
 position:relative;
 z-index:1;
 width:100%;
-max-width:430px;
+max-width:440px;
 margin:auto;
-padding:23px 18px 25px;
+padding:15px 15px 24px;
 }
+
+/* HEADER */
 
 .header{
 display:flex;
-align-items:center;
 justify-content:space-between;
-margin-bottom:25px;
+align-items:center;
+gap:8px;
+margin-bottom:15px;
 }
 
 .brand{
-font-size:15px;
+font-size:14px;
 font-weight:800;
-letter-spacing:1px;
+letter-spacing:.6px;
 }
 
-.brand span{color:#8299ff}
+.brand span{
+color:#91a9ff;
+}
 
-.status{
+.official{
 display:flex;
 align-items:center;
 gap:6px;
-font-size:9px;
-font-weight:700;
-letter-spacing:.8px;
-color:#a8b9ff;
-padding:8px 11px;
-border:1px solid #303d72;
+font-size:8px;
+font-weight:800;
+letter-spacing:.6px;
+color:#c3d0ff;
+padding:8px 10px;
+background:#192342;
+border:1px solid #354875;
 border-radius:30px;
-background:#141b36;
+white-space:nowrap;
 }
 
 .dot{
-width:6px;height:6px;
+width:6px;
+height:6px;
+background:#58e6a0;
 border-radius:50%;
-background:#62e7a0;
-box-shadow:0 0 10px #62e7a0;
+box-shadow:0 0 9px #58e6a0;
 }
+
+/* TOP CTA */
+
+.top-cta{
+position:relative;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:9px;
+width:100%;
+min-height:53px;
+padding:13px 12px;
+margin-bottom:17px;
+border-radius:14px;
+background:linear-gradient(105deg,#527eff,#7956f1,#985fe9);
+box-shadow:0 9px 27px #675cff48;
+color:#fff;
+text-decoration:none;
+font-size:11px;
+font-weight:800;
+letter-spacing:.35px;
+overflow:hidden;
+transition:.3s;
+}
+
+.top-cta:before{
+content:"";
+position:absolute;
+top:0;
+left:-110%;
+height:100%;
+width:60%;
+background:linear-gradient(100deg,transparent,#ffffff50,transparent);
+transform:skewX(-20deg);
+animation:shine 4s infinite;
+}
+
+.top-cta:hover{
+transform:translateY(-2px);
+box-shadow:0 13px 32px #675cff70;
+}
+
+.top-cta svg{
+width:20px;
+height:20px;
+flex-shrink:0;
+}
+
+/* MAIN CARD */
 
 .hero{
 position:relative;
-text-align:center;
-padding:35px 20px 26px;
-border:1px solid #30385b;
-border-radius:25px;
 overflow:hidden;
-background:linear-gradient(150deg,rgba(39,52,100,.65),rgba(14,18,38,.96) 65%);
-box-shadow:0 20px 65px #0007;
+text-align:center;
+padding:25px 17px 22px;
+border:1px solid #303e68;
+border-radius:24px;
+background:linear-gradient(145deg,rgba(38,53,99,.75),rgba(13,18,37,.97) 70%);
+box-shadow:0 20px 55px #0008;
 animation:appear .8s ease both;
 }
 
 .hero:before{
 content:"";
 position:absolute;
-width:220px;height:220px;
-background:#627aff;
-filter:blur(100px);
-opacity:.20;
-top:-145px;left:50%;
+width:210px;
+height:210px;
+top:-140px;
+left:50%;
 transform:translateX(-50%);
+background:#6983ff;
+filter:blur(90px);
+opacity:.24;
+pointer-events:none;
 }
 
-.hero:after{
-content:"";
-position:absolute;
-width:150%;height:1px;
-background:linear-gradient(90deg,transparent,#718dff,transparent);
-top:0;left:-25%;
-animation:shine 4s linear infinite;
+.hero>*{
+position:relative;
+z-index:1;
 }
 
-.hero>*{position:relative}
+/* LOGO */
 
-.symbol{
-width:72px;height:72px;
-margin:0 auto 19px;
-border-radius:23px;
-display:flex;
-align-items:center;
-justify-content:center;
-font-size:29px;
-font-weight:800;
-color:white;
-background:linear-gradient(140deg,#7295ff,#7445e9);
-box-shadow:0 10px 35px #586dff55;
-transform:rotate(-5deg);
-animation:float 3s ease-in-out infinite;
+.logo-wrap{
+width:105px;
+height:105px;
+padding:4px;
+margin:0 auto 15px;
+border-radius:50%;
+background:linear-gradient(140deg,#8caaff,#a26aff,#527cff);
+box-shadow:0 0 0 6px #819aff15,0 10px 30px #617bff50;
+animation:float 4s ease-in-out infinite;
+}
+
+.logo{
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:50%;
+border:3px solid #151d35;
+display:block;
 }
 
 .tag{
 display:inline-block;
-font-size:9px;
-font-weight:800;
-letter-spacing:1.7px;
-color:#aebdff;
-background:#202a50;
-border:1px solid #3b4c84;
+padding:7px 12px;
+margin-bottom:13px;
+border:1px solid #405389;
 border-radius:30px;
-padding:8px 13px;
-margin-bottom:17px;
+background:#202d50;
+color:#b9c8ff;
+font-size:8px;
+font-weight:800;
+letter-spacing:1px;
 }
 
 h1{
 font-size:37px;
+line-height:1.08;
+letter-spacing:-1.5px;
 font-weight:800;
-letter-spacing:-1.8px;
-line-height:1.12;
 }
 
 h1 span{
 display:block;
-background:linear-gradient(90deg,#8da8ff,#b18aff,#7f9aff);
+background:linear-gradient(90deg,#91acff,#c09aff,#7f9bff);
 -webkit-background-clip:text;
 background-clip:text;
 color:transparent;
 }
 
-.subtitle{
-max-width:290px;
-margin:15px auto 23px;
-color:#9299b2;
-font-size:12px;
-line-height:1.85;
+.education{
+font-size:11px;
+font-weight:800;
+letter-spacing:2px;
+margin-top:10px;
+color:#d0d9ff;
 }
 
-.join-btn{
-position:relative;
+.education span{
+color:#9c80ff;
+}
+
+.subtitle{
+max-width:310px;
+margin:13px auto 18px;
+font-size:11px;
+line-height:1.85;
+color:var(--muted);
+}
+
+/* INFO */
+
+.info-list{
+display:grid;
+gap:9px;
+text-align:left;
+margin:0 auto 17px;
+max-width:320px;
+}
+
+.info-item{
+display:flex;
+align-items:center;
+gap:10px;
+padding:10px 11px;
+background:#ffffff07;
+border:1px solid #ffffff12;
+border-radius:12px;
+}
+
+.info-icon{
+width:31px;
+height:31px;
 display:flex;
 align-items:center;
 justify-content:center;
-gap:10px;
-width:100%;
-min-height:55px;
-padding:15px;
-border-radius:13px;
-text-decoration:none;
+flex-shrink:0;
+border-radius:9px;
+background:#718cff20;
+font-size:15px;
+}
+
+.info-text strong{
+display:block;
+font-size:10px;
+margin-bottom:3px;
+}
+
+.info-text small{
+font-size:9px;
+line-height:1.5;
+color:#9ca8c3;
+}
+
+/* SECOND CTA */
+
+.bottom-cta{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:9px;
+min-height:49px;
+padding:12px;
+border:1px solid #758aff80;
+border-radius:12px;
+background:#202e52;
 color:#fff;
-font-size:12px;
+text-decoration:none;
+font-size:10px;
 font-weight:800;
-letter-spacing:.5px;
-background:linear-gradient(100deg,#587cff,#7754f5,#9a63ed);
-box-shadow:0 9px 28px #6659ff50;
 transition:.3s;
-overflow:hidden;
 }
 
-.join-btn:before{
-content:"";
-position:absolute;
-top:0;left:-110%;
-width:60%;height:100%;
-background:linear-gradient(100deg,transparent,#ffffff45,transparent);
-transform:skewX(-20deg);
-animation:buttonShine 3.5s infinite;
+.bottom-cta:hover{
+background:#2d3e70;
 }
 
-.join-btn:hover{
-transform:translateY(-3px);
-box-shadow:0 13px 35px #6659ff80;
+.join-note{
+font-size:9px;
+line-height:1.7;
+color:#a3afc8;
+margin-top:12px;
 }
 
-.telegram{width:19px;height:19px}
+.join-note span{
+color:var(--green);
+}
 
-.note{
-font-size:10px;
-color:#9099b5;
+/* EDUCATION BRAND */
+
+.edu-card{
 margin-top:15px;
+padding:14px 12px;
+border:1px solid #303b60;
+border-radius:15px;
+background:linear-gradient(110deg,#171f3c,#17142f);
+text-align:center;
 }
 
-.note span{color:#65e6a2}
-
-.redirect-info{
-font-size:10px;
-color:#aebdff;
-margin-top:10px;
+.edu-label{
+font-size:8px;
+font-weight:700;
+letter-spacing:1.5px;
+color:#8d9dc5;
+margin-bottom:5px;
 }
 
-.redirect-info strong{color:#65e6a2}
+.edu-name{
+font-size:15px;
+font-weight:800;
+letter-spacing:1px;
+background:linear-gradient(90deg,#9bb4ff,#c29bff);
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
+}
 
-/* NETAD EXPERT BUTTON */
+.edu-caption{
+font-size:9px;
+color:#929cb5;
+margin-top:5px;
+}
+
+/* NETAD */
+
 .ad-section{
 display:flex;
 justify-content:center;
-margin-top:22px;
-animation:appear 1s ease both;
+margin-top:17px;
 }
 
 .ad-btn{
@@ -265,69 +414,91 @@ display:inline-flex;
 align-items:center;
 justify-content:center;
 gap:8px;
-padding:11px 17px;
+padding:10px 15px;
+border:1px solid #ff566d75;
 border-radius:50px;
+background:linear-gradient(110deg,#e32942,#a91638);
+color:white;
 text-decoration:none;
 font-size:9px;
 font-weight:800;
-letter-spacing:1px;
-color:#fff;
-background:linear-gradient(110deg,#e32942,#a91638);
-border:1px solid #ff536b80;
-box-shadow:0 5px 20px #e3294230;
+letter-spacing:.5px;
+box-shadow:0 5px 17px #e3294230;
 transition:.3s;
 }
 
 .ad-btn:hover{
-transform:translateY(-3px);
-box-shadow:0 8px 25px #e3294260;
+transform:translateY(-2px);
 }
 
-.ad-icon{
-font-size:12px;
-}
+/* FOOTER */
 
 .disclaimer{
-font-size:9px;
-line-height:1.7;
+max-width:360px;
+margin:15px auto 0;
 text-align:center;
-color:#727b94;
-margin-top:17px;
+font-size:8px;
+line-height:1.8;
+color:#75819b;
 }
 
 footer{
 text-align:center;
 font-size:9px;
-color:#69728b;
-margin-top:13px;
+color:#77819b;
+margin-top:12px;
 }
 
-footer strong{color:#a3b2ff}
+footer strong{
+color:#a9baff;
+}
+
+/* ANIMATION */
 
 @keyframes float{
-0%,100%{transform:translateY(0) rotate(-5deg)}
-50%{transform:translateY(-7px) rotate(2deg)}
-}
-
-@keyframes shine{
-0%{transform:translateX(-100%)}
-100%{transform:translateX(100%)}
-}
-
-@keyframes buttonShine{
-0%,55%{left:-110%}
-100%{left:150%}
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-5px)}
 }
 
 @keyframes appear{
-from{opacity:0;transform:translateY(18px)}
+from{opacity:0;transform:translateY(15px)}
 to{opacity:1;transform:translateY(0)}
 }
 
+@keyframes shine{
+0%,60%{left:-110%}
+100%{left:150%}
+}
+
 @media(max-width:360px){
-.container{padding:17px 13px}
-h1{font-size:32px}
-.hero{padding:28px 15px 22px}
+.container{
+padding:12px 11px 20px;
+}
+
+.hero{
+padding:22px 13px 18px;
+}
+
+h1{
+font-size:33px;
+}
+
+.logo-wrap{
+width:90px;
+height:90px;
+}
+
+.top-cta{
+font-size:10px;
+min-height:50px;
+}
+}
+
+@media(prefers-reduced-motion:reduce){
+*,*:before,*:after{
+animation:none!important;
+transition:none!important;
+}
 }
 </style>
 </head>
@@ -338,17 +509,39 @@ h1{font-size:32px}
 
 <header class="header">
 <div class="brand">I BULLS <span>SIR.</span></div>
-<div class="status">
+
+<div class="official">
 <span class="dot"></span>
 OFFICIAL COMMUNITY
 </div>
 </header>
 
+<!-- CTA AT TOP -->
+<a
+href="https://t.me/+34h2xjIDHH83YjFl"
+target="_blank"
+rel="noopener noreferrer"
+class="top-cta"
+onclick="trackJoinClick('top_cta')">
+
+<svg viewBox="0 0 24 24" fill="currentColor">
+<path d="M21.8 3.2 18.7 20c-.2 1.2-.9 1.5-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6.1 13.6l-4.9-1.5c-1.1-.4-1.1-1.1.2-1.6L20.5 2.7c.9-.3 1.6.2 1.3.5z"/>
+</svg>
+
+JOIN OUR TELEGRAM COMMUNITY
+<span>→</span>
+</a>
+
 <main>
 
 <section class="hero">
 
-<div class="symbol">I</div>
+<div class="logo-wrap">
+<img
+src="PHOTO-2026-12-24-11-25-04.jpg"
+alt="I Bulls Sir Logo"
+class="logo">
+</div>
 
 <div class="tag">✦ WELCOME TO OUR COMMUNITY</div>
 
@@ -357,50 +550,80 @@ I BULLS
 <span>SIR</span>
 </h1>
 
+<div class="education">
+SHUDHARSHAN <span>EDUCATION</span>
+</div>
+
 <p class="subtitle">
-Explore learning resources, useful updates and educational discussions. Join our Telegram community and stay connected.
+Explore educational resources, learning discussions and useful market-related updates. Connect with a community of people who share an interest in learning.
 </p>
 
-<a href="https://t.me/+34h2xjIDHH83YjFl"
+<div class="info-list">
+
+<div class="info-item">
+<div class="info-icon">📚</div>
+<div class="info-text">
+<strong>Educational Resources</strong>
+<small>Explore useful learning material and information.</small>
+</div>
+</div>
+
+<div class="info-item">
+<div class="info-icon">💬</div>
+<div class="info-text">
+<strong>Learning Discussions</strong>
+<small>Connect and participate in relevant discussions.</small>
+</div>
+</div>
+
+<div class="info-item">
+<div class="info-icon">🔔</div>
+<div class="info-text">
+<strong>Community Updates</strong>
+<small>Stay informed about announcements and updates.</small>
+</div>
+</div>
+
+</div>
+
+<a
+href="https://t.me/+34h2xjIDHH83YjFl"
 target="_blank"
 rel="noopener noreferrer"
-class="join-btn"
-onclick="trackJoinClick('hero_cta')">
+class="bottom-cta"
+onclick="trackJoinClick('bottom_cta')">
 
-<svg class="telegram" viewBox="0 0 24 24" fill="currentColor">
-<path d="M21.8 3.2 18.7 20c-.2 1.2-.9 1.5-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6.1 13.6l-4.9-1.5c-1.1-.4-1.1-1.1.2-1.6L20.5 2.7c.9-.3 1.6.2 1.3.5z"/>
-</svg>
+✈ EXPLORE TELEGRAM COMMUNITY →
 
-JOIN TELEGRAM COMMUNITY →
 </a>
 
-<div class="note">
-<span>●</span> Connect with our official community
-</div>
-
-<div class="redirect-info">
-Redirecting to Telegram in <strong id="countdown">5</strong>s...
-</div>
+<p class="join-note">
+<span>✓</span> Interested in the community? Visit and explore it at your own pace.
+</p>
 
 </section>
 
-<!-- NETAD EXPERT CTA -->
+<div class="edu-card">
+<div class="edu-label">PRESENTED BY</div>
+<div class="edu-name">SHUDHARSHAN EDUCATION</div>
+<div class="edu-caption">Learning • Knowledge • Community</div>
+</div>
+
 <div class="ad-section">
-<a href="https://t.me/+SX3wdjpXjbwwNzg1"
+<a
+href="https://t.me/+SX3wdjpXjbwwNzg1"
 target="_blank"
 rel="noopener noreferrer"
 class="ad-btn">
 
-<span class="ad-icon">✦</span>
-AD MANAGED BY NETAD EXPERT
-<span>↗</span>
+✦ AD MANAGED BY NETAD EXPERT ↗
 
 </a>
 </div>
 
-<div class="disclaimer">
-Educational and informational content only. No specific results or outcomes are guaranteed. Not affiliated with Meta.
-</div>
+<p class="disclaimer">
+Educational and informational content only. Market-related discussions are not financial advice. No profits or specific outcomes are guaranteed. Trading and investing involve financial risk.
+</p>
 
 <footer>
 © 2026 <strong>I BULLS SIR</strong> · All Rights Reserved.
@@ -410,31 +633,15 @@ Educational and informational content only. No specific results or outcomes are 
 </div>
 
 <script>
-const TELEGRAM_URL = "https://t.me/+34h2xjIDHH83YjFl";
-
 function trackJoinClick(placement){
 if(typeof fbq === 'function'){
 fbq('track','Lead',{
-content_name:'I Bulls Sir Telegram',
+content_name:'I Bulls Sir Telegram Community',
+content_category:'Educational Community',
 placement:placement
 });
 }
 }
-
-let secondsLeft = 5;
-const countdownEl = document.getElementById("countdown");
-
-const timer = setInterval(() => {
-secondsLeft -= 1;
-if (countdownEl) {
-countdownEl.textContent = Math.max(secondsLeft, 0);
-}
-if (secondsLeft <= 0) {
-clearInterval(timer);
-trackJoinClick("auto_redirect");
-window.location.replace(TELEGRAM_URL);
-}
-}, 1000);
 </script>
 
 </body>
